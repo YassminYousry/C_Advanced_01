@@ -18,6 +18,11 @@ namespace C__Advanced_01
             return item;
         }
 
+        public T? GetDefault()
+        {
+            return default(T);
+        }
+
     }
 
     class Pair<T1, T2>

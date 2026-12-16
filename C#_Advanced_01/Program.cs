@@ -169,11 +169,21 @@
              - new() must come last
              */
 
-            MultiConstraints<Student> container = new MultiConstraints<Student>();
-            container.Show();
+            //MultiConstraints<Student> container = new MultiConstraints<Student>();
+            //container.Show();
             #endregion
 
             #region Q13
+            // The default keyword is used to get the default value of a type (T) without knowing its actual data type
+
+            Container<int> num = new Container<int>();
+            Console.WriteLine(num.GetDefault());
+
+            Container<bool> flag = new Container<bool>();
+            Console.WriteLine(flag.GetDefault());
+
+            Container<string> text = new Container<string>();
+            Console.WriteLine(text.GetDefault() == null);
             #endregion
 
             #region Q14
