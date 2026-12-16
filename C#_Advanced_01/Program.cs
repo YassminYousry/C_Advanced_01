@@ -156,12 +156,21 @@
             #region Q11
             // The base class constraint is used in generics to ensure that a type parameter (T) is a specific base class or a class that inherits from it
 
-            AnimalContainer<Dog> container = new AnimalContainer<Dog>();
-            Dog dog = new Dog();
-            container.Show(dog);
+            //AnimalContainer<Dog> container = new AnimalContainer<Dog>();
+            //Dog dog = new Dog();
+            //container.Show(dog);
             #endregion
 
             #region Q12
+            /*
+             When combining constraints, their order matters:
+             - class must come first
+             - Interface constraints come next
+             - new() must come last
+             */
+
+            MultiConstraints<Student> container = new MultiConstraints<Student>();
+            container.Show();
             #endregion
 
             #region Q13

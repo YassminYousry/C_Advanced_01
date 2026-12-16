@@ -113,4 +113,13 @@ namespace C__Advanced_01
             animal.Eat();
         }
     }
+
+    class MultiConstraints<T> where T : class, IPrintable, new()
+    {
+        public void Show()
+        {
+            T item = new T();
+            item.Print();
+        }
+    }
 }
