@@ -95,4 +95,22 @@ namespace C__Advanced_01
             item.Print();
         }
     }
+
+    class Animal
+    {
+        public void Eat()
+        {
+            Console.WriteLine("Animal is eating");
+        }
+    }
+    class Dog : Animal
+    {
+    }
+    class AnimalContainer<T> where T : Animal
+    {
+        public void Show(T animal)
+        {
+            animal.Eat();
+        }
+    }
 }

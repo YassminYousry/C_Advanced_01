@@ -148,12 +148,17 @@
             #region Q10
             //The interface constraint is used in generics to ensure that a type parameter(T) implements a specific interface
 
-            Student student = new Student();
-            Printer<Student> printer = new Printer<Student>();
-            printer.PrintItem(student);
+            //Student student = new Student();
+            //Printer<Student> printer = new Printer<Student>();
+            //printer.PrintItem(student);
             #endregion
 
             #region Q11
+            // The base class constraint is used in generics to ensure that a type parameter (T) is a specific base class or a class that inherits from it
+
+            AnimalContainer<Dog> container = new AnimalContainer<Dog>();
+            Dog dog = new Dog();
+            container.Show(dog);
             #endregion
 
             #region Q12
