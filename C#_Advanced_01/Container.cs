@@ -46,4 +46,14 @@ namespace C__Advanced_01
             return item;
         }
     }
+
+    class MyClass<T> where T : struct
+    {
+        public T Value { get; set; }
+
+        public MyClass(T value)
+        {
+            Value = value;
+        }
+    }
 }

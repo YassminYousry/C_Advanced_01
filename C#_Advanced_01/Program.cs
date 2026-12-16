@@ -85,16 +85,35 @@
             #region Q06
             // A generic interface is an interface that uses a type parameter (T). It allows the same interface to work with different data types while maintaining type safety
 
-            Repository<string> text = new Repository<string>();
-            text.Add("Hello");
-            Console.WriteLine(text.Get());
+            //Repository<string> text = new Repository<string>();
+            //text.Add("Hello");
+            //Console.WriteLine(text.Get());
 
-            Repository<int> numbers = new Repository<int>();
-            numbers.Add(4);
-            Console.WriteLine(numbers.Get());
+            //Repository<int> numbers = new Repository<int>();
+            //numbers.Add(4);
+            //Console.WriteLine(numbers.Get());
             #endregion
 
             #region Q07
+            /*
+             The struct constraint is used in generics to restrict the type parameter to value types (structures) only
+             This means the generic type can be:
+              - int
+              - double
+              - char
+              - bool
+              - Any user-defined struct
+             
+             But it cannot be:
+             - string
+             - class objects
+             - Any reference type
+             */
+
+            // MyClass<string> text = new MyClass<string>("Hello"); // Error: string is a reference type, not a value type
+
+            MyClass<int> num = new MyClass<int>(100);
+            Console.WriteLine(num.Value);
             #endregion
 
             #region Q08
