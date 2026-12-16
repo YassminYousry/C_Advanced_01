@@ -187,15 +187,15 @@
             #endregion
 
             #region Q14
-            SafeList<int> numbers = new SafeList<int>();
+            //SafeList<int> numbers = new SafeList<int>();
 
-            numbers.Add(10);
-            numbers.Add(20);
-            numbers.Add(30);
+            //numbers.Add(10);
+            //numbers.Add(20);
+            //numbers.Add(30);
 
-            Console.WriteLine(numbers.Get(0));
-            Console.WriteLine(numbers.Get(2));
-            Console.WriteLine(numbers.Get(5));
+            //Console.WriteLine(numbers.Get(0));
+            //Console.WriteLine(numbers.Get(2));
+            //Console.WriteLine(numbers.Get(5));
             #endregion
 
             #region Q15
