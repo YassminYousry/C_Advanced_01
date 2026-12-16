@@ -23,16 +23,23 @@
             #endregion
 
             #region Q02
-            Container<int> number = new Container<int>();
-            number.Add(100);
-            Console.WriteLine(number.Get());
+            //Container<int> number = new Container<int>();
+            //number.Add(100);
+            //Console.WriteLine(number.Get());
 
-            Container<string> text = new Container<string>();
-            text.Add("Hello");
-            Console.WriteLine(text.Get());
+            //Container<string> text = new Container<string>();
+            //text.Add("Hello");
+            //Console.WriteLine(text.Get());
             #endregion
 
             #region Q03
+            // Multiple type parameters allow a generic class to work with more than one data type at the same time.
+            // This is useful when you need to store or manipulate two different types of values in the same class.
+
+            Pair<int, string> student = new Pair<int, string>(1, "Yassmin");
+
+            Console.WriteLine(student.First);
+            Console.WriteLine(student.Second);
             #endregion
 
             #region Q04
