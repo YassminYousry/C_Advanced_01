@@ -23,6 +23,13 @@
             #endregion
 
             #region Q02
+            Container<int> number = new Container<int>();
+            number.Add(100);
+            Console.WriteLine(number.Get());
+
+            Container<string> text = new Container<string>();
+            text.Add("Hello");
+            Console.WriteLine(text.Get());
             #endregion
 
             #region Q03
