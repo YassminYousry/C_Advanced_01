@@ -47,11 +47,21 @@ namespace C__Advanced_01
         }
     }
 
-    class MyClass<T> where T : struct
+    class MyClassStruct<T> where T : struct
     {
         public T Value { get; set; }
 
-        public MyClass(T value)
+        public MyClassStruct(T value)
+        {
+            Value = value;
+        }
+    }
+
+    class MyClassClass<T> where T : class
+    {
+        public T Value { get; set; }
+
+        public MyClassClass(T value)
         {
             Value = value;
         }

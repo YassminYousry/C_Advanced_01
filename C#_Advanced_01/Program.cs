@@ -110,13 +110,31 @@
              - Any reference type
              */
 
-            // MyClass<string> text = new MyClass<string>("Hello"); // Error: string is a reference type, not a value type
+            // MyClassStruct<string> text = new MyClassStruct<string>("Hello"); // Error: string is a reference type, not a value type
 
-            MyClass<int> num = new MyClass<int>(100);
-            Console.WriteLine(num.Value);
+            //MyClassStruct<int> num = new MyClassStruct<int>(100);
+            //Console.WriteLine(num.Value);
             #endregion
 
             #region Q08
+            /*
+             The class constraint is used in generics to restrict the type parameter to reference types only
+             This means T can be:
+             - string
+             - Any class you create
+             - Other reference types
+
+             But it cannot be:
+             - int
+             - double
+             - bool
+             - Any struct
+            */
+
+            //MyClass<int> number = new MyClass<int>(10); // Error: int is a value type, not a reference type
+
+            MyClassClass<string> text = new MyClassClass<string>("Hello");
+            Console.WriteLine(text.Value);
             #endregion
 
             #region Q09
