@@ -66,4 +66,21 @@ namespace C__Advanced_01
             Value = value;
         }
     }
+
+    class Factory<T> where T : new()
+    {
+        public T Create()
+        {
+            return new T();
+        }
+    }
+    class Student
+    {
+        public string Name { get; set; }
+
+        public Student()
+        {
+            Name = "Unknown";
+        }
+    }
 }

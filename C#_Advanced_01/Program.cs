@@ -133,11 +133,16 @@
 
             //MyClass<int> number = new MyClass<int>(10); // Error: int is a value type, not a reference type
 
-            MyClassClass<string> text = new MyClassClass<string>("Hello");
-            Console.WriteLine(text.Value);
+            //MyClassClass<string> text = new MyClassClass<string>("Hello");
+            //Console.WriteLine(text.Value);
             #endregion
 
             #region Q09
+            // The new() constraint is used in generics to ensure that the type parameter has a public parameterless constructor
+
+            Factory<Student> factory = new Factory<Student>();
+            Student student = factory.Create();
+            Console.WriteLine(student.Name);
             #endregion
 
             #region Q10
