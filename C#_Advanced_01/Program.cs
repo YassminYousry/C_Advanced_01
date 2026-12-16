@@ -176,17 +176,26 @@
             #region Q13
             // The default keyword is used to get the default value of a type (T) without knowing its actual data type
 
-            Container<int> num = new Container<int>();
-            Console.WriteLine(num.GetDefault());
+            //Container<int> num = new Container<int>();
+            //Console.WriteLine(num.GetDefault());
 
-            Container<bool> flag = new Container<bool>();
-            Console.WriteLine(flag.GetDefault());
+            //Container<bool> flag = new Container<bool>();
+            //Console.WriteLine(flag.GetDefault());
 
-            Container<string> text = new Container<string>();
-            Console.WriteLine(text.GetDefault() == null);
+            //Container<string> text = new Container<string>();
+            //Console.WriteLine(text.GetDefault() == null);
             #endregion
 
             #region Q14
+            SafeList<int> numbers = new SafeList<int>();
+
+            numbers.Add(10);
+            numbers.Add(20);
+            numbers.Add(30);
+
+            Console.WriteLine(numbers.Get(0));
+            Console.WriteLine(numbers.Get(2));
+            Console.WriteLine(numbers.Get(5));
             #endregion
 
             #region Q15
