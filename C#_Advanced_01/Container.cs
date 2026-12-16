@@ -74,13 +74,25 @@ namespace C__Advanced_01
             return new T();
         }
     }
-    class Student
+    class Student : IPrintable
     {
         public string Name { get; set; }
 
         public Student()
         {
             Name = "Unknown";
+        }
+
+        public void Print()
+        {
+            Console.WriteLine("Student Information");
+        }
+    }
+    class Printer<T> where T : IPrintable
+    {
+        public void PrintItem(T item)
+        {
+            item.Print();
         }
     }
 }

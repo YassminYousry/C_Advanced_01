@@ -140,12 +140,17 @@
             #region Q09
             // The new() constraint is used in generics to ensure that the type parameter has a public parameterless constructor
 
-            Factory<Student> factory = new Factory<Student>();
-            Student student = factory.Create();
-            Console.WriteLine(student.Name);
+            //Factory<Student> factory = new Factory<Student>();
+            //Student student = factory.Create();
+            //Console.WriteLine(student.Name);
             #endregion
 
             #region Q10
+            //The interface constraint is used in generics to ensure that a type parameter(T) implements a specific interface
+
+            Student student = new Student();
+            Printer<Student> printer = new Printer<Student>();
+            printer.PrintItem(student);
             #endregion
 
             #region Q11

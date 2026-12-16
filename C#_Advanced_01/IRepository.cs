@@ -9,4 +9,9 @@ namespace C__Advanced_01
         void Add(T item);
         T? Get();
     }
+
+    interface IPrintable
+    {
+        void Print();
+    }
 }
