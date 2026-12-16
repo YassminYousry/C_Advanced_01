@@ -9,6 +9,11 @@
             b = temp;
         }
 
+        static T FindMax<T>(T a, T b) where T : IComparable<T>
+        {
+            return a.CompareTo(b) > 0 ? a : b;
+        }
+
         static void Main(string[] args)
         {
             #region Q01
@@ -56,20 +61,25 @@
             // - Type Safety
             // - Reduce duplicate code
 
-            int x = 10, y = 20;
-            Swap(ref x, ref y);
+            //int x = 10, y = 20;
+            //Swap(ref x, ref y);
 
-            Console.WriteLine($"x = {x}, y = {y}");
+            //Console.WriteLine($"x = {x}, y = {y}");
 
-            string s1 = "Hello";
-            string s2 = "World";
+            //string s1 = "Hello";
+            //string s2 = "World";
 
-            Swap(ref s1, ref s2);
+            //Swap(ref s1, ref s2);
 
-            Console.WriteLine($"s1 = {s1}, s2 = {s2}");
+            //Console.WriteLine($"s1 = {s1}, s2 = {s2}");
             #endregion
 
             #region Q05
+            int maxInt = FindMax(10, 20);
+            Console.WriteLine(maxInt);
+
+            string maxString = FindMax("Apple", "Banana");
+            Console.WriteLine(maxString);
             #endregion
             #region Q06
             #endregion
