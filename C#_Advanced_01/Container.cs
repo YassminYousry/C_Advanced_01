@@ -31,4 +31,19 @@ namespace C__Advanced_01
             Second = second;
         }
     }
+
+    class Repository<T> : IRepository<T>
+    {
+        private T? item;
+
+        public void Add(T item)
+        {
+            this.item = item;
+        }
+
+        public T? Get()
+        {
+            return item;
+        }
+    }
 }

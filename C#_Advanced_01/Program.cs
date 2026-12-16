@@ -75,13 +75,23 @@
             #endregion
 
             #region Q05
-            int maxInt = FindMax(10, 20);
-            Console.WriteLine(maxInt);
+            //int maxInt = FindMax(10, 20);
+            //Console.WriteLine(maxInt);
 
-            string maxString = FindMax("Apple", "Banana");
-            Console.WriteLine(maxString);
+            //string maxString = FindMax("Apple", "Banana");
+            //Console.WriteLine(maxString);
             #endregion
+
             #region Q06
+            // A generic interface is an interface that uses a type parameter (T). It allows the same interface to work with different data types while maintaining type safety
+
+            Repository<string> text = new Repository<string>();
+            text.Add("Hello");
+            Console.WriteLine(text.Get());
+
+            Repository<int> numbers = new Repository<int>();
+            numbers.Add(4);
+            Console.WriteLine(numbers.Get());
             #endregion
 
             #region Q07
