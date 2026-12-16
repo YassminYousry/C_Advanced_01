@@ -2,6 +2,13 @@
 {
     internal class Program
     {
+        static void Swap<T>(ref T a, ref T b)
+        {
+            T temp = a;
+            a = b;
+            b = temp;
+        }
+
         static void Main(string[] args)
         {
             #region Q01
@@ -36,13 +43,30 @@
             // Multiple type parameters allow a generic class to work with more than one data type at the same time.
             // This is useful when you need to store or manipulate two different types of values in the same class.
 
-            Pair<int, string> student = new Pair<int, string>(1, "Yassmin");
+            //Pair<int, string> student = new Pair<int, string>(1, "Yassmin");
 
-            Console.WriteLine(student.First);
-            Console.WriteLine(student.Second);
+            //Console.WriteLine(student.First);
+            //Console.WriteLine(student.Second);
             #endregion
 
             #region Q04
+            // A generic method is a method that uses a type parameter (T) instead of a specific data type. It can work with different types without rewriting the method
+            // uses:
+            // - Code Reusability for different data types
+            // - Type Safety
+            // - Reduce duplicate code
+
+            int x = 10, y = 20;
+            Swap(ref x, ref y);
+
+            Console.WriteLine($"x = {x}, y = {y}");
+
+            string s1 = "Hello";
+            string s2 = "World";
+
+            Swap(ref s1, ref s2);
+
+            Console.WriteLine($"s1 = {s1}, s2 = {s2}");
             #endregion
 
             #region Q05
